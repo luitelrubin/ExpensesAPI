@@ -1,0 +1,5 @@
+.vscode
+appsettings.Development.json
+Migrations
+bin
+obj
